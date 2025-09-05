@@ -1,0 +1,12 @@
+import React from "react";
+
+function Footer() {
+  return (
+    <footer className="bg-red-600 text-white py-6 text-center">
+      <p>© 2025 Lava Burger. جميع الحقوق محفوظة.</p>
+      <p>تط</p>
+    </footer>
+  );
+}
+
+export default Footer;
